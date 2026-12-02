@@ -9,6 +9,7 @@ use App\Http\Middleware\RedirectIfAdminOrPetugas;
 use App\Http\Middleware\EnsureAdmin;
 use Illuminate\Support\Facades\Gate;
 use Illuminate\Support\Facades\Auth;
+use App\Http\Controllers\AiSearchController;
 
 require __DIR__.'/auth.php';
 
@@ -78,6 +79,9 @@ Route::post('/review/{buku_id}', [ReviewController::class, 'store'])->name('revi
 Route::get('/reviews/create/{buku_id}', [ReviewController::class, 'create'])->name('reviews.create')->middleware(['auth', RedirectIfAdminOrPetugas::class]);
 // Route::get('/review/{buku}', [ReviewController::class, 'create'])->name('review.form');
 
+Route::post('/ai-search', [AiSearchController::class, 'search'])
+    ->name('ai.search')
+    ->middleware('auth');
 
 
 

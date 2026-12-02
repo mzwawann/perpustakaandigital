@@ -7,12 +7,14 @@
                 Welcome to <span class="text-blue-700">PerpusKu</span>
             </h1>
             <div class="flex space-x-4 mt-6">
-                <a href="#about" class="bg-blue-600 text-white px-6 py-3 rounded-lg shadow-md hover:bg-blue-700">
+                <a href="{{ route('bukus.koleksi-buku') }}" class="bg-blue-600 text-white px-6 py-3 rounded-lg shadow-md hover:bg-blue-700">
                     Get Started
                 </a>
             </div>
         </div>
     </section>
+
+    @include('components.ai-search')
 
     <div class="w-full max-w-5xl px-6 m-auto">
         <section class="text-center py-16">
