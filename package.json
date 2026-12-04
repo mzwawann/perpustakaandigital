@@ -17,7 +17,6 @@
         "vite": "^6.0"
     },
     "dependencies": {
-        "@tailwindcss/vite": "^4.0.5",
         "flowbite": "^3.1.2"
     }
 }
