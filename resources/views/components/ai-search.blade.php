@@ -74,6 +74,11 @@
             const data = await response.json();
 
             if (!response.ok) {
+                // Cek jika user belum login (HTTP 401)
+                if (response.status === 401) {
+                    message.innerHTML = 'Silakan <a href="{{ route('login') }}" class="font-semibold text-blue-600 underline hover:text-blue-800">login terlebih dahulu</a> untuk menggunakan pencarian AI.';
+                    return;
+                }
                 throw new Error(data.message || 'Pencarian gagal.');
             }
 
