@@ -16,24 +16,19 @@
                     <div>
                         <div class="mb-6">
                             <h3 class="font-bold text-lg">Alamat</h3>
-                            <p>Jl. Parangtritis No.KM.11, Dukuh, Sabdodadi, Kec. Bantul, Kabupaten Bantul, Daerah
-                                Istimewa Yogyakarta 55715</p>
+                            <p>Jl. Dr. Wahidin Sudirohusodo No.5-25, Kotabaru, Kec. Gondokusuman, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55224</p>
                         </div>
                         <div class="mb-6">
                             <h3 class="font-bold text-lg">Kontak</h3>
-                            <p>+1 5589 55488 55</p>
+                            <a href="wa.me/6281391607395">+62 813-9160-7395</a>
                         </div>
                         <div class="mb-6">
                             <h3 class="font-bold text-lg">Email</h3>
-                            <p>info@example.com</p>
+                            <p>pmb@staff.ukdw.ac.id</p>
                         </div>
                     </div>
                     <div>
-                        <iframe
-                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d18440.793665897527!2d110.35210944305766!3d-7.8882804136374585!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e7b00889ad8f84d%3A0x2e0009ca7815eaf0!2sSMK%20Negeri%201%20Bantul!5e0!3m2!1sen!2sid!4v1739464216271!5m2!1sen!2sid"
-                            class="w-full h-48 md:h-60 rounded-lg" allowfullscreen="" loading="lazy"
-                            referrerpolicy="no-referrer-when-downgrade">
-                        </iframe>
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d18808.1188377821!2d110.37298077641408!3d-7.784083760571995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e7a5828f6fb7ef7%3A0xb710cc588f40770e!2sUniversitas%20Kristen%20Duta%20Wacana%20Yogyakarta%20(UKDW%20Yogyakarta)!5e1!3m2!1sen!2sid!4v1796399631137!5m2!1sen!2sid" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
                     </div>
                 </div>
 
