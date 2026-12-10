@@ -1,0 +1,5 @@
+cd perpustakaandigital
+
+php artisan serve
+npm run dev
+python ai_search_integrated
